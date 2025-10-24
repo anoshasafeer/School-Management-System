@@ -1,0 +1,455 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+
+/* ---------------Navbar----------------- */
+.background{
+    background-color: #130342;
+    color:white;
+}
+.navbar-custom {
+   border-bottom: 4px solid #f6931c;
+ 
+}
+.logo-text{
+  line-height: 0;
+  gap: 0px; /* reduce space between lines */
+  margin-left: 4px;
+  position: relative;
+  
+}
+.logo-text h4{
+
+  margin-top: 0px;
+  font-size:large;
+  font-weight: bold;
+  margin: 0px;
+}
+.logo-text h6{
+  margin-left: 12px;
+  margin-top: 0px;
+  font-size: small;
+  margin: 0px;
+  justify-content: center;
+  
+}
+
+
+.navbar-brand .logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.navbar-nav .nav-link {
+  color: #000;
+  font-weight: 500;
+  margin: 0 10px;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #fff;
+}
+
+.button {
+  background-color: #f6931c;
+  max-width: 120px;
+  border-radius: 8px;
+  color: #000;
+ 
+}
+.button a{
+  color: #000;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .navbar-nav {
+    text-align: center;
+  }
+}
+
+
+/* -----------------Home------------------------- */
+.hero-section
+{
+   position: relative;
+  width: 100%;
+  height: 100vh; /* full viewport height */
+  background-image: 
+    linear-gradient(to right, rgba(8, 47, 103),rgba(8, 47, 103, 0.7), rgba(0, 0, 0, 0.2)),
+    url("./assets/school.jpg");
+  background-size: cover;       /* scales image to cover entire div */
+  background-position: center;  /* centers image inside div */
+  background-repeat: no-repeat;
+  
+  
+}
+.content 
+{
+  max-width: 500px;
+  height: auto;
+  position: absolute;
+ top: 27%;
+ left: 5%;
+  
+}
+.content h1{
+  color: #d87802;
+  font-family:'Times New Roman', Times, serif;
+  font-weight: 800;
+  font-size: 46px;
+}
+.content  p{
+ font-family: 'Inter', sans-serif;
+  text-align: center;
+  letter-spacing: 0.4px;
+}
+#home button{
+   background-color: #f6931c;
+  max-width: 170px;
+  border-radius: 8px;
+  color: #000;
+  font-family: poppins;
+  font-weight: normal;
+}
+
+/* -----------------Faculty------------------------- */
+
+/* Faculty Section */
+.faculty-section {
+  background-color: #f8f9fa;
+}
+
+.faculty-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #0d6efd; /* Bootstrap primary blue */
+}
+
+/* Card Styling */
+.faculty-card {
+  position: relative;
+  border: none;
+  border-bottom: 3px solid #0d6efd;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.faculty-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* Image Styling */
+.faculty-img {
+  height: 250px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+/* Blue Number Circle */
+.faculty-number {
+  position: absolute;
+  top: 170px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #0d6efd;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Card Body */
+.card-body {
+  padding-top: 2.5rem;
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+.faculty-subject {
+  color: #0d6efd;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.card-text {
+  color: #6c757d;
+  font-size: 0.95rem;
+}
+
+/* -----------------Admission Form------------------------- */
+
+#admission
+{
+  height: auto; 
+   background-color: whitesmoke;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+ 
+ 
+}
+#admission  h2{
+font-size: 2rem;
+  color: rgb(49, 28, 112);
+  margin-bottom: 70px;
+  font-weight: bold;
+  font-family: popins;
+}
+
+.form-css {
+  max-width: 900px;
+  margin: 0 auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Make form rows display side-by-side inputs */
+@media (min-width: 768px) {
+  .form-row {
+    display: flex;
+    gap: 1.5rem; /* space between fields */
+  }
+
+  .form-row .flex-item {
+    flex: 1; /* equal width inputs */
+  }
+}
+
+/* On small screens, fields stack naturally */
+@media (max-width: 767px) {
+  .form-row {
+    display: block;
+  }
+}
+
+/* Better spacing */
+.form-css .form-label {
+  color: #000;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+}
+
+.form-css .btn {
+  font-weight: 600;
+  border: 0px;
+}
+
+/* Optional: slightly lift the form */
+.form-css {
+  transition: transform 0.3s ease;
+}
+.form-css:hover {
+  transform: translateY(-3px);
+}
+.table-section h3{
+  font-size: 2rem;
+  color: rgb(49, 28, 112);
+  margin-bottom: 70px;
+  font-weight: bold;
+  font-family: popins;
+}
+.table-section thead
+{
+  background-color: #f6931c;
+  border: 1px solid #f6931c;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  
+}
+.table-section tbody
+{
+   font-family: 'Inter', sans-serif;
+  font-weight: 500;
+}
+.table-section .btn{
+  border: 0px;
+  font-weight: 400;
+}
+
+/* -----------------Faculty ------------------------- */
+#faculty
+{
+  height: auto;
+}
+#faculty h2{
+  font-size: 2rem;
+  color: rgb(49, 28, 112);
+  margin-bottom: 70px;
+  font-weight: bold;
+  font-family: popins;
+}
+.faculty-number {
+  position: absolute;      
+  top: 230px;                
+  right: 20px;              
+  background-color: #c07315; 
+  color: white;              
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 50%;       
+  width: 35px;              
+  height: 35px;              
+  display: flex;             
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2); 
+}
+
+
+/* -----------------Vision------------------------- */
+#vision
+{
+  height: auto;
+  
+}
+.container h2{
+  margin-top: 30px;
+   font-size: 2rem;
+  color: rgb(49, 28, 112);
+  margin-bottom: 70px;
+  font-weight: bold;
+  font-family: popins;
+}
+.vision-content
+{
+  display: flex;
+  margin-top: 60px;
+
+}
+
+.vision-img
+{
+  max-width: 400px;
+  max-height: 400px;
+  align-items: left;
+  margin-bottom: 50px;
+}
+.vision-img img{
+   width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
+.vision-content p{
+  text-align: justify;
+  margin-left: 30px;
+  padding: 20px;
+  width: 1000px;
+  margin-top: 20px;
+}
+
+/* -----------------Subject Offered ------------------------- */
+#subjects {
+  background-color: #f8f9fa;
+  padding: 80px 0;
+  text-align: center;
+}
+#subjects .container
+{
+  margin-bottom: 30px;
+  margin: 0 auto;
+  margin-right: 20px;
+}
+
+#subjects .container h2 {
+  font-size: 2rem;
+  color: rgb(49, 28, 112);
+  margin-bottom: 70px;
+  font-weight: bold;
+  font-family: popins;
+}
+
+/* Grid layout */
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  justify-items: center;
+  padding: 0 30px;
+  margin-bottom: 70px;
+ 
+}
+
+/* Card styling */
+.subject-card {
+  position: relative;
+  background: #fff;
+  border-radius: 20px 20px 20px 0px;
+  padding: 40px 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 280px;
+  transition: all 0.3s ease;
+}
+
+.subject-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* Circle icon area */
+.subject-icon {
+  background-color: #0b5f6d;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  /* display: flex; */
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px auto;
+ 
+}
+
+.subject-icon img {
+  width: 100px;
+  height: 100px;
+}
+
+/* Title and text */
+.subject-card h3 {
+  font-size: 1.2rem;
+  color: #0b5f6d;
+  margin-bottom: 10px;
+}
+
+.subject-card p {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Number in corner */
+.card-number {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #0b5f6d;
+  opacity: 0.2;
+}
+/* -----------------Footer ------------------------- */
+.footer-section
+{
+  background-color: #cc7b17;
+  color: black;
+}
+.about p
+{
+  text-align: justify;
+  margin-right: 70px;
+ 
+}
